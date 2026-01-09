@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "130936041874",
+    "project_id": "smart-health-consulting-bc869",
+    "storage_bucket": "smart-health-consulting-bc869.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130936041874:android:ec8b13d2993ce5b3e4914b",
+        "android_client_info": {
+          "package_name": "com.ensias.healthcareapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "130936041874-5i44g753abvpbjin89qssl4rku9gbg6q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrqmT5LWNNWb76Lrk9AUVzJ7q7ABekRVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "130936041874-5i44g753abvpbjin89qssl4rku9gbg6q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

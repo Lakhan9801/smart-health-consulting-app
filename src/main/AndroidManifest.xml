@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ensias.smarthealthconsultingapp">
+
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Smart Health Consulting App"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+        <activity android:name="com.ensias.smarthealthconsultingapp.MyCalendarDoctorActivity"></activity>
+        <activity android:name="com.ensias.smarthealthconsultingapp.TestActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.AppointementActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.FicheInfo" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.PatientInfoActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.DossierMedical" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.ChatActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.PatientRequestPage" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.DoctorHomeActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.EditProfileDoctorActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.ConfirmedAppointmensActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.PatientAppointementsActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.ProfilePatientActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.MyDoctorsAvtivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.ProfileDoctorActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.EditProfilePatientActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.DoctorAppointementActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.FicheActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.MyPatientsActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.SearchPatActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.FirstSigninActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.HomeActivity" />
+        <activity android:name="com.ensias.smarthealthconsultingapp.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>
